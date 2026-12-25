@@ -5,11 +5,11 @@ REST API serving the ILRL lab website data (projects, publications, people, news
 [![CI](https://github.com/bruce12-glitch/ILRL-Backend/actions/workflows/ci.yml/badge.svg)](https://github.com/bruce12-glitch/ILRL-Backend/actions/workflows/ci.yml)
 [![Node 22](https://img.shields.io/badge/Node-22-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![Express](https://img.shields.io/badge/Express-5-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
+[![Express](https://img.shields.io/badge/Express-4-000000?style=flat-square&logo=express&logoColor=white)](https://expressjs.com)
 
 ---
 
-## 🧭 About ILRL
+## About ILRL
 
 **ILRL (Inference-in-Loop & Recurrence Lab)** is a remote-first research lab building open systems for efficient LLM inference. This backend serves the lab's public website data via a clean REST API.
 
@@ -19,7 +19,7 @@ REST API serving the ILRL lab website data (projects, publications, people, news
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js 22+ (see `.nvmrc`)
@@ -53,7 +53,7 @@ Without SMTP credentials the contact endpoint accepts the payload, logs it, and 
 
 ---
 
-## 📡 API Endpoints
+## API Endpoints
 
 All responses are JSON shaped `{ status, data }` (lists add `meta.count`).
 
@@ -99,7 +99,7 @@ GET /api/projects/entroprefill
 
 ---
 
-## 🔒 Security
+## Security
 
 - **Helmet** headers (CSP, HSTS, etc.)
 - **CORS** restricted to `FRONTEND_URL` + lab Pages site
@@ -110,7 +110,7 @@ GET /api/projects/entroprefill
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 src/
@@ -132,7 +132,7 @@ src/
 
 ---
 
-## 🔗 Links
+## Links
 
 - **Frontend Repo:** https://github.com/bruce12-glitch/ILRL-Frontend-
 - **Backend Repo:** https://github.com/bruce12-glitch/ILRL-Backend
@@ -140,10 +140,10 @@ src/
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Runtime:** Node.js 22 + TypeScript 5 (ESM via `ts-node-dev`)
-- **Framework:** Express 5
+- **Framework:** Express 4
 - **Validation:** express-validator
 - **Email:** Nodemailer (SMTP)
 - **Security:** Helmet, CORS, express-rate-limit
@@ -152,7 +152,7 @@ src/
 
 ---
 
-## 📦 Deployment
+## Deployment
 
 ```bash
 npm run build
@@ -175,7 +175,7 @@ CMD ["node", "dist/server.js"]
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repo
 2. Create a feature branch
@@ -185,6 +185,6 @@ CMD ["node", "dist/server.js"]
 
 ---
 
-## 📄 License
+## License
 
-MIT — see [LICENSE](LICENSE) for details.
+All rights reserved — see [LICENSE](LICENSE) for details.
