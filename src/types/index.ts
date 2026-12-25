@@ -1,3 +1,13 @@
+export interface ApiResponse<T> {
+  status: number;
+  data: T;
+  meta?: {
+    count?: number;
+    [key: string]: unknown;
+  };
+  error?: string;
+}
+
 export interface Metric {
   label: string;
   value: string;
@@ -33,18 +43,31 @@ export interface Paper {
 }
 
 export interface Person {
-  id: string;
+  id?: string;
   name: string;
   role: string;
-  affiliation: string;
+  affiliation?: string;
   focus: string;
   email?: string;
   github?: string;
+  scholar?: string;
+  linkedin?: string;
+  photo?: string;
+  tint?: string;
+}
+
+export interface PeopleGroup {
+  faculty: Person[];
+  team: Person[];
+  alumni: Person[];
 }
 
 export interface NewsItem {
+  id: string;
   date: string;
-  tag: string;
-  text: string;
+  title: string;
+  detail: string;
+  tag?: string;
+  text?: string;
   link?: string;
 }

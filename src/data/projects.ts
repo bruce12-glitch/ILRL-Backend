@@ -1,4 +1,4 @@
-import type { Project, Paper, Person, NewsItem, Metric, LAB_META } from "../types";
+import type { Project, Metric } from "../types";
 
 export const LAB_META = {
   name: "ILRL Labs",
@@ -71,7 +71,7 @@ export const PROJECTS: Project[] = [
     arxivUrl: "https://arxiv.org/abs/2610.09757",
     code: "https://github.com/bruce12-glitch/Entro-Prefill",
     summary:
-      "Retrieval-Augmented Generation pipelines stuff puluhan of retrieved passages into the prompt, paying quadratic O(N²) prefill latency on distracting chunks before decoding a single output token.",
+      "Retrieval-Augmented Generation pipelines stuff dozens of retrieved passages into the prompt, paying quadratic O(N²) prefill latency on distracting chunks before decoding a single output token.",
     problemStatement:
       "Uniform token dropping during prefill corrupts cross-document reasoning if an informative passage is partially truncated or dropped before its semantic utility stabilizes across early transformer layers.",
     contributions: [
